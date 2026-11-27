@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ===== SEO: meta ===== -->
+<title>AIライティングの下書きはどう直す？重複・数値・一次情報の確認手順 | TEXTYLE</title>
+<meta name="description" content="AIライティングの下書きを公開前に直す手順を解説します。同じ内容の重複、数値の突合せ、一次情報の追加、AIチェック後のライターの目視確認まで、順番とチェックリストをまとめました。">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://textyle-ni.net/column/ai-writing-draft-check.html">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+
+<!-- ===== SEO: OGP ===== -->
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="AIライティングの下書きはどう直す？重複・数値・一次情報の確認手順">
+<meta property="og:description" content="AIの下書きを公開前に確認する手順を、重複・数値・一次情報・目視確認の順にまとめました。">
+<meta property="og:url" content="https://textyle-ni.net/column/ai-writing-draft-check.html">
+<meta property="og:site_name" content="TEXTYLE">
+<meta property="og:image" content="https://textyle-ni.net/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TEXTYLE / REGIONAL CREATIVE">
+
+<!-- ===== SEO: Twitter Card ===== -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AIライティングの下書きはどう直す？重複・数値・一次情報の確認手順">
+<meta name="twitter:description" content="AIの下書きを公開前に確認する手順を、重複・数値・一次情報・目視確認の順にまとめました。">
+<meta name="twitter:image" content="https://textyle-ni.net/assets/og-image.png">
+
+<!-- ===== SEO: 構造化データ ===== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "TEXTYLE",
+      "item": "https://textyle-ni.net/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "お役立ち情報",
+      "item": "https://textyle-ni.net/column/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "AIライティングの下書きはどう直す？重複・数値・一次情報の確認手順",
+      "item": "https://textyle-ni.net/column/ai-writing-draft-check.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "AIライティングの下書きはどう直す？重複・数値・一次情報の確認手順",
+  "author": {
+    "@type": "Person",
+    "name": "志賀玲",
+    "alternateName": "Akira Shiga"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TEXTYLE"
+  },
+  "mainEntityOfPage": "https://textyle-ni.net/column/ai-writing-draft-check.html",
+  "dateModified": "2026-11-27",
+  "inLanguage": "ja"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "AIで書いた記事は、SEOで不利になりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Googleは、制作方法ではなくコンテンツの品質を重視する考え方を示しています。一方で、読者にとっての価値を加えないまま生成AIで大量のページを作ると、スパムに関するポリシーに違反する可能性があります。順位が上がるかどうかは保証できないため、公開前に内容を確かめることが大切です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "数値の確認は、AIに任せるだけではいけませんか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AIのチェックは、食い違いの候補を洗い出す作業として使えます。ただし、AIが見落とすこともあります。TEXTYLEでは、AI自身によるチェックの後に、必ずライター自身が目で確認するルールにしています。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "一次情報がない場合でも、記事は公開できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "公開はできますが、他の記事と似た内容になりやすくなります。まずは、問い合わせで聞かれた質問や、社内の記録に残っている判断の理由など、手元にある素材を探してみてください。確認できないことは、書かないほうが安全です。"
+      }
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../assets/styles.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G9D9HLRV4Y"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-G9D9HLRV4Y');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="../index.html"><img class="logo-lockup" src="../assets/logo-lockup.png" alt="TEXTYLE / REGIONAL CREATIVE" width="640" height="202" loading="eager"></a>
+    <nav class="site-nav">
+      <a href="../index.html#specialty">専門領域</a>
+      <a href="../works.html">実績</a>
+      <a href="../service/diagnostic.html">サービス</a>
+      <a href="../index.html#pricing">料金</a>
+      <a href="../index.html#profile">プロフィール</a>
+      <a href="index.html">お役立ち情報</a>
+      <a href="../index.html#faq">FAQ</a>
+      <a href="../index.html#contact">お問い合わせ</a>
+      <a href="../en.html">EN</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero page-hero column-hero">
+  <div class="wrap hero-inner">
+    <div class="hero-grid">
+      <div class="breadcrumb"><a href="../index.html">TEXTYLE</a> / <a href="index.html">お役立ち情報</a> / AIライティングの下書きはどう直す？重複・数値・一次情報の確認手順</div>
+      <div class="eyebrow">Column — AI時代の文章づくり</div>
+      <h1>AIライティングの下書きはどう直す？<br class="br-mobile">重複・数値・一次情報の確認手順</h1>
+      <p class="lede">AIライティングの下書きを、そのまま公開してよいか迷っていませんか。同じ内容の重複、数値の突合せ、一次情報の追加、最後の目視確認まで、直す順番をまとめます。</p>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,30 C240,70 480,0 720,30 C960,60 1200,0 1440,30 L1440,80 L0,80 Z" style="fill:var(--paper)"></path>
+  </svg>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="article-body">
+
+      <div class="article-meta-bar">
+        <span class="cat-tag">AI時代の文章づくり</span>
+        <span>最終更新日：2026年11月27日</span>
+      </div>
+
+      <p>AIライティングの下書きは、公開前に4つの順で確認します。同じ内容の重複を削る、数値を元の資料と突き合わせる、一次情報を足す、最後にライターが自分の目で読む。この順番です。</p>
+      <p>記事を作る人はもちろん、原稿を受け取る発注者が確認するときにも使える内容です。</p>
+
+      <div class="callout">
+        <h3>このページで分かること</h3>
+        <ul style="margin-bottom:0;">
+          <li>AIの下書きで直したい「同じ内容の重複」の見つけ方</li>
+          <li>数値の突合せで確かめる項目</li>
+          <li>一次情報を足す場所の探し方</li>
+          <li>AIチェックの後に、ライターが目で確認すること</li>
+        </ul>
+      </div>
+
+      <h2>AIライティングの下書きは「読める」と「出せる」が違う</h2>
+      <p>文章が自然に読めることと、公開してよい内容であることは別の話です。なめらかな文章ほど、繰り返しや数字の誤りに気づきにくくなります。</p>
+      <p>建物にたとえると、下書きは組み上がった直後の状態です。見た目が整っていても、引き渡しの前には検査が必要です。記事にも、公開前の検査の手順を決めておきます。</p>
+
+      <h2>AIの下書きでは「同じ内容の重複」を削る</h2>
+      <p>AIの下書きで「これは使えない」と直すことになる例が、同じ内容の重複です。言い回しを変えながら、同じ主張が何度も出てくる状態を指します。</p>
+      <p>重複があると、読む人はなかなか次の話に進めません。文字数は多くても、受け取れる情報は増えないままです。</p>
+
+      <h3>重複を見つけるには、見出しごとに一言で要約する</h3>
+      <p>おすすめは、見出しごとの内容を一言で書き出す方法です。並べてみて同じ一言になる箇所があれば、そこが重複の候補です。</p>
+      <ul>
+        <li>リード文と最初の見出しで、同じ説明をしていないか</li>
+        <li>各見出しの終わりが、似たまとめ方になっていないか</li>
+        <li>本文とよくある質問が、同じ文の繰り返しになっていないか</li>
+      </ul>
+
+      <h3>重複は、言い換えずに片方を消す</h3>
+      <p>重複した文は、言い換えても内容が同じままです。いちばん伝わる場所を1つ決めて、ほかは削ります。削った結果、見出しの中身がほとんど残らない場合は、見出しごと統合します。文字数の目標に合わせるために、残しておく必要はありません。</p>
+
+      <h2>数値の突合せは、元の資料と並べて確認する</h2>
+      <p>突合せとは、記事に書いた数字と、元の資料の数字を照らし合わせる作業です。TEXTYLEでは、この作業にAIを使い、そのあとでライターも自分の目で確認します。</p>
+
+      <h3>突合せで確かめる4つの項目</h3>
+      <ul>
+        <li><strong>数字：</strong>桁や小数点まで、資料と一致しているか</li>
+        <li><strong>単位：</strong>円と万円、㎡と坪などが入れ替わっていないか</li>
+        <li><strong>時点：</strong>何年何月の情報か。古い制度の数字ではないか</li>
+        <li><strong>出典：</strong>その数字が、示した資料に実際に書かれているか</li>
+      </ul>
+
+      <h3>元の資料がない数値は、載せない</h3>
+      <p>AIは、もっともらしい数字を作ってしまうことがあります。元の資料をたどれない数字は、削るか、確認できる数字に差し替えます。AIに照合を頼むときも、記事の本文だけでなく、元の資料を一緒に渡します。本文だけでは、何と照らし合わせるのかが分からないからです。</p>
+
+      <h2>一次情報は、下書きの足りない場所に加える</h2>
+      <p>重複と数値を直したら、次は中身を足します。一次情報とは、その会社や現場でしか得られない体験、記録、判断の理由などのことです。一般的な説明だけで終わっている段落が、足す場所の目印になります。</p>
+
+      <h3>一次情報を探すための質問</h3>
+      <ul>
+        <li>この話について、お客様からどんな質問を受けたか</li>
+        <li>なぜそのやり方を選んだのか</li>
+        <li>記録や写真で確かめられる出来事はあるか</li>
+      </ul>
+      <p>素材の探し方は、<a href="ichiji-joho-tokubetsu-shuzai-de-nakuteii.html">一次情報は、特別な取材でなくていい</a>のコラムで詳しく紹介しています。建設会社の素材については、<a href="primary-source-construction-content.html">建設会社の「一次情報」とは何か</a>もご覧ください。</p>
+
+      <h3>体験談は、AIに作らせない</h3>
+      <p>足りないからといって、AIに体験談を書かせることは避けてください。実際にはない出来事は、一次情報ではありません。素材がない箇所は、担当者に聞くか、書かないままにします。</p>
+
+      <h2>AIチェックの後は、ライターが必ず目で読む</h2>
+      <p>TEXTYLEがライターに伝えているルールは、AI自身によるチェックの後、必ずライター自身が目で確認することです。AIが「問題なし」と返しても、そこで終わりにはしません。</p>
+      <p>AIのチェックは、下検査のような位置づけです。原稿を出す責任は、確認した人の側にあります。</p>
+
+      <h3>目視確認で見るところ</h3>
+      <ul>
+        <li>削ったはずの重複が残っていないか</li>
+        <li>数字が、元の資料と合っているか</li>
+        <li>追加した一次情報が、実際の内容と違っていないか</li>
+        <li>見出しの問いに、本文が答えているか</li>
+      </ul>
+      <p>画面で流し読みをすると、見慣れた文章は飛ばしてしまいがちです。数字と固有名詞は、1つずつ指で追うつもりで確認します。</p>
+
+      <h2>AI記事の公開前チェックリスト</h2>
+      <ul>
+        <li>見出しごとの要約を並べ、重複を削った</li>
+        <li>数字・単位・時点・出典を、元の資料と照らし合わせた</li>
+        <li>資料をたどれない数値を残していない</li>
+        <li>一次情報を足し、作った体験談が混ざっていない</li>
+        <li>AIチェックの後に、ライター自身が目で確認した</li>
+      </ul>
+      <p>発注者の立場なら、この5項目を外注先への質問にも使えます。原稿に何を渡せばよいかは、<a href="ii-genko-towa-nanika.html">「いい原稿」とは何か</a>のコラムで整理しています。</p>
+
+      <div class="article-cta">
+        <h3>建設・住宅系記事の診断ツールを試してみませんか</h3>
+        <p>公開前の原稿を、別の視点から見直したいときにご活用ください。記事の確認体制づくりや、記事制作のご相談も承っています。</p>
+        <div class="cta-buttons">
+          <a class="btn-primary" href="../service/diagnostic.html">診断ツールを試す</a>
+          <a class="btn-primary" href="mailto:a.shiga@textyle-ni.net">メールで相談する</a>
+        </div>
+      </div>
+
+      <h2>よくある質問</h2>
+      <div class="faq-item">
+        <p class="faq-q">AIで書いた記事は、SEOで不利になりますか？</p>
+        <p class="faq-a">Googleは、制作方法ではなくコンテンツの品質を重視する考え方を示しています。一方で、読者にとっての価値を加えないまま生成AIで大量のページを作ると、スパムに関するポリシーに違反する可能性があります。順位が上がるかどうかは保証できないため、公開前に内容を確かめることが大切です。</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">数値の確認は、AIに任せるだけではいけませんか？</p>
+        <p class="faq-a">AIのチェックは、食い違いの候補を洗い出す作業として使えます。ただし、AIが見落とすこともあります。TEXTYLEでは、AI自身によるチェックの後に、必ずライター自身が目で確認するルールにしています。</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">一次情報がない場合でも、記事は公開できますか？</p>
+        <p class="faq-a">公開はできますが、他の記事と似た内容になりやすくなります。まずは、問い合わせで聞かれた質問や、社内の記録に残っている判断の理由など、手元にある素材を探してみてください。確認できないことは、書かないほうが安全です。</p>
+      </div>
+
+      <p>参考：Google検索セントラル「<a href="https://developers.google.com/search/blog/2023/02/google-search-and-ai-content?hl=ja" target="_blank" rel="noopener noreferrer">AI 生成コンテンツに関する Google 検索のガイダンス</a>」「<a href="https://developers.google.com/search/docs/fundamentals/using-gen-ai-content?hl=ja" target="_blank" rel="noopener noreferrer">生成 AI によるコンテンツを使用するためのガイダンス</a>」</p>
+
+    </div>
+  </div>
+</section>
+
+<section class="cta-section reveal" style="position:relative;">
+  <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" style="transform:rotate(180deg); margin-bottom:-2px;">
+    <path d="M0,30 C240,70 480,0 720,30 C960,60 1200,0 1440,30 L1440,80 L0,80 Z" style="fill:var(--paper)"></path>
+  </svg>
+  <div class="wrap" style="padding: 20px 28px 10px;">
+    <div class="eyebrow" style="display:flex;">Contact</div>
+    <h2>お仕事のご相談を承ります</h2>
+    <p class="lede">SEOコンテンツ設計、記事執筆・編集、LPライティングなど、お仕事のご相談はこちらから。</p>
+    <div class="cta-buttons">
+      <a class="btn-primary" href="mailto:a.shiga@textyle-ni.net">メールで相談する</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <span>© 2026 TEXTYLE </span>
+      <span>Niigata, Japan</span>
+      <span class="foot-sns">
+        <a href="https://x.com/textyle_n" target="_blank" rel="noopener noreferrer" aria-label="TEXTYLE X（旧Twitter）">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.22-6.83-5.97 6.83H1.66l7.73-8.84L1.25 2.25h6.83l4.72 6.24zm-1.16 17.52h1.83L7.02 4.13H5.06z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61593211798780" target="_blank" rel="noopener noreferrer" aria-label="TEXTYLE Facebookページ">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.45h-1.26c-1.24 0-1.63.77-1.63 1.56v1.89h2.78l-.44 2.91h-2.34V22c4.78-.79 8.44-4.94 8.44-9.94z"/></svg>
+        </a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  } else {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+  }
+</script>
+
+</body>
+</html>
