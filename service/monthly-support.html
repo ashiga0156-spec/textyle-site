@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ===== SEO: meta ===== -->
+<title>月額サポート | TEXTYLE(テキスタイル)| 志賀玲</title>
+<meta name="description" content="更新が止まったサイトの運用を毎月サポートする、TEXTYLEの月額サポートプラン。GA4・Search Consoleの月次レポート、記事のディレクション、軽微な更新対応まで。初回診断30,000円（税別）から始められます。">
+<link rel="canonical" href="https://textyle-ni.net/service/monthly-support.html">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+
+<!-- ===== SEO: OGP ===== -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="月額サポート | TEXTYLE">
+<meta property="og:description" content="更新が止まったサイトの運用を毎月サポートする、TEXTYLEの月額サポートプラン。GA4・Search Consoleの月次レポート、記事のディレクション、軽微な更新対応まで。初回診断30,000円（税別）から始められます。">
+<meta property="og:url" content="https://textyle-ni.net/service/monthly-support.html">
+<meta property="og:site_name" content="TEXTYLE">
+<meta property="og:image" content="https://textyle-ni.net/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TEXTYLE / REGIONAL CREATIVE">
+
+<!-- ===== SEO: Twitter Card ===== -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="月額サポート | TEXTYLE">
+<meta name="twitter:description" content="更新が止まったサイトの運用を毎月サポートする、TEXTYLEの月額サポートプラン。GA4・Search Consoleの月次レポート、記事のディレクション、軽微な更新対応まで。初回診断30,000円（税別）から始められます。">
+<meta name="twitter:image" content="https://textyle-ni.net/assets/og-image.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== copied from the site's assets/styles.css ===== */
+:root{
+  --navy:#14497a;
+  --navy-deep:#0d2f52;
+  --navy-soft:#4d729b;
+  --gold:#eab613;
+  --gold-deep:#a97e05;
+  --paper:#fafaf8;
+  --paper-tint:#f2f1ea;
+  --ink:#1c2430;
+  --ink-soft:#5b6472;
+  --line:rgba(20,73,122,0.14);
+  --display:'Zen Kaku Gothic New', sans-serif;
+  --body:'Noto Sans JP', sans-serif;
+  --latin:'Poppins', sans-serif;
+  --max:1040px;
+}
+*{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--body);
+  line-height:1.85;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+a{ color:var(--navy); }
+a:focus-visible, .compare-table-wrap:focus-visible{ outline:2px solid var(--gold-deep); outline-offset:3px; }
+.wrap{ max-width:var(--max); margin:0 auto; padding:0 28px; }
+img{ max-width:100%; display:block; }
+
+/* header */
+.site-header{
+  position:sticky; top:0; z-index:50;
+  background:rgba(250,250,248,0.92);
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);
+}
+.site-header .wrap{
+  display:flex; align-items:center; justify-content:space-between;
+  padding-top:14px; padding-bottom:14px;
+}
+.site-header img.logo-lockup{ height:30px; width:auto; }
+nav.site-nav{ display:flex; gap:26px; }
+nav.site-nav a{
+  font-family:var(--body); font-weight:500; font-size:14px;
+  color:var(--ink); text-decoration:none;
+  border-bottom:2px solid transparent;
+  padding-bottom:3px;
+}
+nav.site-nav a:hover{ border-color:var(--gold); color:var(--navy); }
+
+/* sections and headings */
+section{ padding:84px 0; scroll-margin-top:64px; }
+section.tint{ background:var(--paper-tint); }
+.section-head{ margin-bottom:40px; max-width:62ch; }
+.eyebrow{
+  font-family:var(--latin); font-weight:600; font-size:12.5px;
+  letter-spacing:.14em; color:var(--gold); text-transform:uppercase;
+  margin-bottom:20px;
+}
+.section-head .eyebrow{ color:var(--gold-deep); }
+h1{
+  font-family:var(--display); font-weight:900;
+  font-size:clamp(28px, 4.6vw, 42px); line-height:1.55;
+  margin:0 0 22px;
+  word-break:keep-all; overflow-wrap:break-word;
+}
+h2{
+  font-family:var(--display); font-weight:700;
+  font-size:clamp(22px, 3vw, 28px);
+  color:var(--ink); margin:0;
+}
+.phrase{ display:inline-block; }
+.profile-text{ font-size:14.5px; color:var(--ink-soft); max-width:100ch; margin:0 0 40px; }
+
+/* hero */
+.hero{
+  position:relative;
+  background:linear-gradient(155deg, var(--navy) 0%, var(--navy-deep) 100%);
+  color:#fff; overflow:hidden;
+  padding:76px 0 0;
+}
+.hero-inner{ position:relative; z-index:2; }
+.hero .hero-grid{ max-width:800px; }
+.lede{ font-size:15.5px; color:rgba(255,255,255,0.82); max-width:56ch; margin:0 0 30px; }
+.cta-row{ display:flex; align-items:center; gap:22px; flex-wrap:wrap; margin-bottom:54px; }
+.wave{ display:block; width:100%; height:64px; position:relative; }
+@media (min-width:1080px){
+  .hero .hero-grid{ max-width:980px; }
+  .hero .lede{ max-width:820px; }
+  .profile-text{ max-width:980px; }
+}
+
+/* buttons */
+.btn-primary{
+  display:inline-block;
+  background:var(--gold); color:var(--navy-deep);
+  font-family:var(--body); font-weight:700; font-size:15px;
+  padding:14px 30px; border-radius:100px;
+  text-decoration:none;
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.btn-primary:hover{ transform:translateY(-1px); box-shadow:0 8px 20px rgba(0,0,0,0.25); }
+.btn-secondary{
+  font-family:var(--body); font-weight:500; font-size:14.5px;
+  color:#fff; text-decoration:none;
+  border-bottom:1px solid rgba(255,255,255,0.5);
+  padding-bottom:2px;
+}
+.btn-secondary:hover{ border-color:var(--gold); color:var(--gold); }
+
+/* cards (.specialty-card) */
+.specialty-card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-top:3px solid var(--gold);
+  border-radius:6px;
+  padding:28px 24px;
+}
+.specialty-card h3{
+  font-family:var(--display); font-weight:700; font-size:16.5px;
+  color:var(--navy); margin:0 0 12px;
+}
+.specialty-card .card-link{
+  font-family:var(--body); font-size:13px; font-weight:500;
+  text-decoration:none; color:var(--navy);
+  border-bottom:1px solid var(--navy-soft);
+}
+.specialty-card .card-link:hover{ color:var(--gold-deep); border-color:var(--gold-deep); }
+.pill{
+  font-family:var(--body); font-size:11px; font-weight:600;
+  background:var(--navy); color:#fff;
+  padding:4px 11px; border-radius:100px; white-space:nowrap;
+}
+.case{
+  background:#fff;
+  border:1px solid var(--line);
+  border-left:4px solid var(--navy);
+  border-radius:4px;
+  padding:24px 26px;
+}
+
+/* comparison table */
+.compare-table-wrap{ overflow-x:auto; margin:18px 0 0; border:1px solid var(--line); border-radius:6px; background:#fff; }
+table.compare-table{ width:100%; border-collapse:collapse; font-size:13px; min-width:640px; }
+table.compare-table th{ background:var(--navy); color:#fff; font-family:var(--body); font-weight:600; text-align:left; padding:12px 14px; }
+table.compare-table td{ padding:12px 14px; border-top:1px solid var(--line); color:var(--ink-soft); vertical-align:top; }
+table.compare-table tr:nth-child(even) td{ background:var(--paper-tint); }
+
+/* closing (.cta-section) */
+.cta-section{
+  position:relative;
+  background:linear-gradient(155deg, var(--navy) 0%, var(--navy-deep) 100%);
+  color:#fff; text-align:center;
+}
+.cta-section .eyebrow{ display:flex; justify-content:center; color:var(--gold); }
+.cta-section h2{ color:#fff; margin-bottom:16px; }
+.cta-section .lede{ margin:0 auto 34px; color:rgba(255,255,255,0.82); }
+.cta-buttons{ display:flex; flex-direction:column; align-items:center; gap:16px; }
+
+/* footer */
+footer{ background:var(--navy-deep); color:rgba(255,255,255,0.7); padding:34px 0; }
+footer .foot-row{
+  display:flex; justify-content:space-between; align-items:center;
+  font-size:12px; flex-wrap:wrap; gap:8px;
+}
+footer .foot-sns{ display:flex; align-items:center; gap:14px; }
+footer .foot-sns a{
+  display:inline-flex; align-items:center; justify-content:center;
+  color:rgba(255,255,255,0.7); transition:color .2s ease;
+}
+footer .foot-sns a:hover{ color:var(--gold); }
+footer .foot-sns svg{ width:18px; height:18px; display:block; }
+
+/* ===== page-specific parts, built on the site's values ===== */
+.small{ margin:0; font-size:13px; color:var(--ink-soft); }
+
+.entry, .plans{ display:grid; grid-template-columns:1fr; gap:20px; }
+.box{ display:flex; flex-direction:column; align-items:flex-start; position:relative; }
+.box .small{ margin-bottom:12px; }
+.price{ margin:0 0 14px; font-size:15px; font-weight:700; color:var(--navy); line-height:1.6; }
+.price b{ font-family:'Poppins', 'Noto Sans JP', sans-serif; font-size:26px; color:var(--gold-deep); font-variant-numeric:tabular-nums; }
+.price small{ font-size:12.5px; font-weight:400; color:var(--ink-soft); margin-left:4px; white-space:nowrap; }
+.list{ list-style:none; margin:0 0 22px; padding:14px 0 0; border-top:1px dashed var(--line); width:100%; }
+.list li{ position:relative; padding:6px 0 6px 22px; font-size:14px; color:var(--ink); }
+.list li::before{
+  content:""; position:absolute; left:2px; top:1.15em;
+  width:10px; height:6px;
+  border:solid var(--gold-deep); border-width:0 0 2px 2px;
+  transform:rotate(-45deg);
+}
+.list .note{ display:block; font-size:12.5px; color:var(--ink-soft); line-height:1.7; }
+.box > a{ margin-top:auto; }
+.plan.light, .plan.premium{ border-top-color:var(--navy); }
+.plan.standard{ box-shadow:0 10px 24px rgba(20,73,122,0.12); }
+.plan h3 span{ display:block; font-family:var(--body); font-size:13px; font-weight:400; color:var(--ink-soft); }
+.plan .pill{ position:absolute; top:28px; right:24px; }
+.plan .base{ margin:0 0 14px; padding:8px 14px; width:100%; background:var(--paper-tint); border-radius:4px; font-size:13px; font-weight:700; color:var(--navy); }
+
+.flow-title, .table-title{ font-family:var(--display); font-weight:700; font-size:16px; color:var(--navy); margin:56px 0 12px; scroll-margin-top:80px; }
+.flow{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr; gap:10px; align-items:stretch; }
+.flow li{ font-size:14px; color:var(--ink-soft); }
+.flow strong{ display:block; font-family:var(--display); font-size:16px; color:var(--ink); }
+.flow .arrow{ align-self:center; justify-self:center; transform:rotate(90deg); color:var(--gold-deep); font-size:22px; line-height:1; }
+
+.hint{ display:none; }
+table.compare-table tbody th, table.compare-table thead td{ position:sticky; left:0; }
+table.compare-table thead td{ background:var(--navy); border-top:none; }
+table.compare-table tbody th{ width:25%; background:#fff; color:var(--ink); border-top:1px solid var(--line); vertical-align:top; }
+table.compare-table tbody tr:nth-child(even) th{ background:var(--paper-tint); }
+table.compare-table td.s{ color:var(--ink); font-weight:700; }
+table.compare-table td.none{ color:var(--ink-soft); font-weight:400; }
+
+/* conditions: .price-table rows */
+.cond{ margin:0; font-size:14px; }
+.cond > div{ display:grid; grid-template-columns:13em 1fr; gap:24px; padding:11px 16px; border-top:1px solid var(--line); }
+.cond > div:first-child{ border-top:none; }
+.cond > div:nth-child(even){ background:var(--paper-tint); }
+.cond dt{ font-weight:700; color:var(--ink); }
+.cond dd{ margin:0; color:var(--ink-soft); }
+
+/* wave meets the section above */
+.cta-section{ padding-top:0; }
+.cta-section .wave{ transform:rotate(180deg); margin-top:-1px; }
+.cta-section .wrap{ padding-top:20px; }
+
+@media (min-width:900px){
+  .entry{ grid-template-columns:repeat(2,1fr); gap:26px; }
+  .plans{ grid-template-columns:repeat(3,1fr); gap:22px; }
+  .flow{ grid-template-columns:1fr auto 1fr; gap:18px; }
+  .flow .arrow{ transform:none; }
+}
+@media (max-width:720px){
+  nav.site-nav{ gap:14px 16px; flex-wrap:wrap; width:100%; }
+  nav.site-nav a{ font-size:13px; }
+  .site-header .wrap{ flex-direction:column; align-items:flex-start; gap:10px; padding-bottom:16px; }
+  section{ scroll-margin-top:140px; }
+  .flow-title, .table-title{ scroll-margin-top:150px; }
+  table.compare-table{ min-width:560px; }
+  table.compare-table tbody th{ width:128px; }
+  .hint{ display:block; }
+  .cond > div{ grid-template-columns:1fr; gap:4px; }
+}
+@media (prefers-reduced-motion:reduce){ html{ scroll-behavior:auto; } .btn-primary{ transition:none; } }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G9D9HLRV4Y"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-G9D9HLRV4Y');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="https://textyle-ni.net/"><img class="logo-lockup" src="../assets/logo-lockup.png" alt="TEXTYLE / REGIONAL CREATIVE" width="640" height="202" loading="eager"></a>
+    <nav class="site-nav">
+      <a href="https://textyle-ni.net/#specialty">専門領域</a>
+      <a href="https://textyle-ni.net/works.html">実績</a>
+      <a href="https://textyle-ni.net/service/diagnostic.html">サービス</a>
+      <a href="https://textyle-ni.net/#pricing">料金</a>
+      <a href="https://textyle-ni.net/#profile">プロフィール</a>
+      <a href="https://textyle-ni.net/column/index.html">お役立ち情報</a>
+      <a href="https://textyle-ni.net/#faq">FAQ</a>
+      <a href="https://textyle-ni.net/#contact">お問い合わせ</a>
+      <a href="https://textyle-ni.net/en.html">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-grid">
+    <div class="eyebrow">新潟のフリーランスSEOコンテンツディレクター</div>
+    <h1><span class="phrase">サイトはあるが、</span><span class="phrase">更新も集客も</span><span class="phrase">止まっている。</span><br><span class="phrase">そんな会社の</span><span class="phrase">サイト運用を、</span><span class="phrase">毎月お手伝いします。</span></h1>
+    <p class="lede">アクセス状況の確認、改善のご提案、ページの更新、記事や事例づくりの進行まで。TEXTYLEが、御社のサイト運用を毎月サポートします。まずは現状を知るところから始められます。</p>
+    <div class="cta-row">
+      <a class="btn-primary" href="https://textyle-ni.net/tools/diagnostic.html">無料診断ツールを試す</a>
+      <a class="btn-secondary" href="#plans">プランを見る</a>
+    </div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,30 C240,70 480,0 720,30 C960,60 1200,0 1440,30 L1440,80 L0,80 Z" style="fill:var(--paper)"></path>
+  </svg>
+</section>
+
+<section id="entry">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Process</div>
+      <h2>まずは、現状の確認から</h2>
+    </div>
+    <p class="profile-text">いきなり月額のご契約ではなく、無料診断ツールや初回診断から始めていただく流れです。</p>
+
+    <div class="entry">
+      <article class="specialty-card box">
+        <h3>無料診断ツール</h3>
+        <p class="price"><b>無料</b><small>登録不要</small></p>
+        <ul class="list">
+          <li>記事を貼り付けると、AIが5つの視点からスコアを付けます</li>
+          <li>過去に公開した記事が1本あれば、その記事で試せます</li>
+          <li>1級土木施工管理技士が監修</li>
+          <li>無料版で確認できるのはスコアのみです</li>
+        </ul>
+        <a class="btn-primary" href="https://textyle-ni.net/tools/diagnostic.html">無料診断ツールを試す</a>
+      </article>
+
+      <article class="specialty-card box">
+        <h3>初回診断</h3>
+        <p class="price"><b>30,000円</b><small>（税別）</small></p>
+        <p class="small">月額プランをお申し込みの場合、初回診断料30,000円（税別）は初月料金に全額充当します（診断納品後30日以内のお申し込み、1社1回まで）。</p>
+        <ul class="list">
+          <li>ヒアリング</li>
+          <li>主要ページ、GA4、Search Consoleの確認<span class="note">主要ページはトップページと、主要な3ページまでが対象です</span><span class="note">GA4：サイトの訪問状況がわかるGoogleの解析ツール</span><span class="note">Search Console：Google検索での表示回数や検索キーワードがわかるツール</span><span class="note">GA4・Search Consoleが未設定の場合は、設定状況の確認と導入のご案内まで行います</span></li>
+          <li>記事1本の診断と赤字修正案（5,000字まで・修正案は重要度順に最大10か所）<span class="note">診断ツールと、1級土木施工管理技士による目視確認にもとづきます</span></li>
+          <li>診断メモと、3か月の運用プランのご提案</li>
+          <li>結果のオンライン説明（30分）</li>
+        </ul>
+        <p class="small">納品は、必要な資料をお預かりしてから7営業日以内です。</p>
+        <a class="btn-primary" href="https://textyle-ni.net/#contact">相談する</a>
+      </article>
+    </div>
+
+    <h3 class="flow-title">月額サポートまでの流れ</h3>
+    <ol class="flow">
+      <li class="case"><strong>はじめに：無料診断ツール／初回診断</strong>今のサイトの状態を確認します。</li>
+      <li class="arrow" aria-hidden="true">→</li>
+      <li class="case"><strong>その後：月額サポート</strong>3つのプランから、毎月の支援へ進みます。</li>
+    </ol>
+  </div>
+</section>
+
+<section class="tint" id="plans">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Pricing</div>
+      <h2>月額サポートプラン</h2>
+    </div>
+    <p class="profile-text">どこまで一緒に進めるかに合わせて、3つのプランをご用意しています。価格はすべて税別です。</p>
+
+    <div class="plans">
+      <article class="specialty-card box plan light">
+        <h3>ライト<span>見守りプラン</span></h3>
+        <p class="price"><b>30,000円</b>／月<small>（税別）</small></p>
+        <ul class="list">
+          <li>GA4・Search Consoleの月次レポート<span class="note">簡易版1枚＋短いコメント</span><span class="note">Search Console：Google検索での表示回数や検索キーワードがわかるツール</span></li>
+          <li>チャット相談<span class="note">営業時間内。原則、翌営業日までに返信</span></li>
+          <li>軽微な更新：月2回まで<span class="note">1回＝軽微な修正1件（1ページへの、文章・写真の差し替えや小さな追記など）</span></li>
+        </ul>
+        <a class="btn-primary" href="https://textyle-ni.net/#contact">相談する</a>
+      </article>
+
+      <article class="specialty-card box plan standard">
+        <span class="pill">標準プラン</span>
+        <h3>スタンダード<span>伴走プラン</span></h3>
+        <p class="price"><b>50,000円</b>／月<small>（税別）</small></p>
+        <p class="base">ライトの内容すべてに加えて</p>
+        <ul class="list">
+          <li>GA4・Search Consoleの月次レポート（詳細版）<span class="note">2〜3枚＋改善提案つき</span><span class="note">ライトの簡易版に代わるものです</span></li>
+          <li>オンライン打ち合わせ：月1回（60分）</li>
+          <li>記事・事例のディレクション：月1本<span class="note">企画、キーワード（検索される言葉）選び、構成づくり、原稿の確認。執筆は含まず、別料金のオプションです</span></li>
+          <li>更新：月4回まで</li>
+        </ul>
+        <a class="btn-primary" href="https://textyle-ni.net/#contact">相談する</a>
+      </article>
+
+      <article class="specialty-card box plan premium">
+        <h3>プレミアム<span>育成プラン</span></h3>
+        <p class="price"><b>80,000円</b>／月<small>（税別）</small></p>
+        <p class="base">スタンダードの内容すべてに加えて</p>
+        <ul class="list">
+          <li>記事・事例のディレクション：月2本<span class="note">3本目は別料金で、状況によりご相談のうえ対応します</span><span class="note">執筆は含みません</span></li>
+          <li>四半期ごとの戦略見直し<span class="note">キーワード設計と、内部リンク（サイト内のページ同士のつながり）の見直しを含みます</span></li>
+          <li>優先対応：チャット回答は原則当日中<span class="note">平日17時までの受付分が対象です。それ以降と土日祝の分は翌営業日に回答します</span></li>
+        </ul>
+        <a class="btn-primary" href="https://textyle-ni.net/#contact">相談する</a>
+      </article>
+    </div>
+
+    <h3 class="table-title" id="compare">プラン比較表</h3>
+    <p class="small hint">表は横にスクロールできます。</p>
+    <div class="compare-table-wrap" role="region" aria-labelledby="compare" tabindex="0">
+      <table class="compare-table">
+        <thead>
+          <tr><td></td><th scope="col" class="l">ライト</th><th scope="col" class="s">スタンダード</th><th scope="col" class="p">プレミアム</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">月額（税別）</th><td>30,000円</td><td class="s">50,000円</td><td>80,000円</td></tr>
+          <tr><th scope="row">GA4・Search Console月次レポート</th><td>あり（簡易版）</td><td class="s">あり（詳細版）</td><td>あり（詳細版）</td></tr>
+          <tr><th scope="row">チャット相談の返信</th><td>原則 翌営業日まで</td><td class="s">原則 翌営業日まで</td><td>原則 当日中（平日17時までの受付分）</td></tr>
+          <tr><th scope="row">更新</th><td>月2回まで</td><td class="s">月4回まで</td><td>月4回まで</td></tr>
+          <tr><th scope="row">オンライン打ち合わせ</th><td class="none">なし</td><td class="s">月1回（60分）</td><td>月1回（60分）</td></tr>
+          <tr><th scope="row">記事・事例のディレクション</th><td class="none">なし</td><td class="s">月1本</td><td>月2本（3本目は別料金）</td></tr>
+          <tr><th scope="row">四半期の戦略見直し</th><td class="none">なし</td><td class="s none">なし</td><td>あり</td></tr>
+          <tr><th scope="row">記事の執筆</th><td class="none">別料金</td><td class="s none">別料金</td><td class="none">別料金</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="conditions">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Terms</div>
+      <h2>ご契約の条件と注意点</h2>
+    </div>
+    <p class="profile-text">お申し込みの前に、ご確認をお願いいたします。</p>
+    <dl class="cond">
+      <div><dt>お支払い</dt><dd>月額料金は、その月の初めに前払いです。</dd></div>
+      <div><dt>初回診断のお支払い</dt><dd>お申し込みの後、着手前に前払いでお支払いいただきます。</dd></div>
+      <div><dt>最低契約期間</dt><dd>3か月（契約期間は、契約開始月から数えます）</dd></div>
+      <div><dt>契約の更新</dt><dd>最低契約期間（3か月）の終了後は、1か月ごとの自動更新です。</dd></div>
+      <div><dt>解約</dt><dd>解約は、終了したい月の前月末までにお申し出ください（最低契約期間の3か月は継続いただきます）。</dd></div>
+      <div><dt>営業時間</dt><dd>平日9:00〜17:00（土日祝はお休みです）。</dd></div>
+      <div><dt>更新対応について</dt><dd>更新の回数は月ごとに数え、未使用分は翌月へ繰り越しません。ページの新設や大きなレイアウト変更は、更新回数には含めず、別途お見積もりします。</dd></div>
+      <div><dt>記事の執筆</dt><dd>各プランに執筆は含まれません。執筆を含む記事制作は、別料金のオプションとして1本から承ります。文字量や分野に応じてお見積もりします。プランに含まれるディレクションの対象記事については、執筆料のみで承ります。プランのディレクション本数を超える記事は、通常の執筆＋ディレクション料金です。</dd></div>
+      <div><dt>成果について</dt><dd>検索順位やアクセス数を保証するものではありません。お渡しするのは、月次レポート、改善のご提案、更新・制作の作業そのものです。</dd></div>
+      <div><dt>対応範囲外</dt><dd>デザイン制作、システム開発、広告運用</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="cta-section">
+  <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,30 C240,70 480,0 720,30 C960,60 1200,0 1440,30 L1440,80 L0,80 Z" style="fill:var(--paper)"></path>
+  </svg>
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h2><span class="phrase">サイトのこと、</span><span class="phrase">まずはご相談ください</span></h2>
+    <p class="lede">「どのプランが合うかわからない」「何から手を付ければよいかわからない」という段階でも、ご相談いただけます。</p>
+    <div class="cta-buttons">
+    <a class="btn-primary" href="https://textyle-ni.net/#contact">相談する</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <span>© 2026 TEXTYLE </span>
+      <span>Niigata, Japan</span>
+      <span class="foot-sns">
+        <a href="https://x.com/textyle_n" target="_blank" rel="noopener noreferrer" aria-label="TEXTYLE X（旧Twitter）">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.22-6.83-5.97 6.83H1.66l7.73-8.84L1.25 2.25h6.83l4.72 6.24zm-1.16 17.52h1.83L7.02 4.13H5.06z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61593211798780" target="_blank" rel="noopener noreferrer" aria-label="TEXTYLE Facebookページ">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.45h-1.26c-1.24 0-1.63.77-1.63 1.56v1.89h2.78l-.44 2.91h-2.34V22c4.78-.79 8.44-4.94 8.44-9.94z"/></svg>
+        </a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

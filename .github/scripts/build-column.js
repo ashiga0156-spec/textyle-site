@@ -27,10 +27,11 @@ const SITE_URL = 'https://textyle-ni.net';
 // ルート直下の固定ページ(このスクリプトでは自動生成しない部分)
 // ページが増えた場合はここに追記してください。
 const STATIC_PAGES = [
-  { loc: `${SITE_URL}/`, lastmod: '2026-11-29', changefreq: 'weekly', priority: '1.0' },
+  { loc: `${SITE_URL}/`, lastmod: '2026-12-01', changefreq: 'weekly', priority: '1.0' },
   { loc: `${SITE_URL}/works.html`, lastmod: '2026-08-24', changefreq: 'monthly', priority: '0.9' },
-  { loc: `${SITE_URL}/service/diagnostic.html`, lastmod: '2026-11-29', changefreq: 'monthly', priority: '0.9' },
-  { loc: `${SITE_URL}/tools/diagnostic.html`, lastmod: '2026-09-28', changefreq: 'monthly', priority: '0.8' },
+  { loc: `${SITE_URL}/service/diagnostic.html`, lastmod: '2026-12-01', changefreq: 'monthly', priority: '0.9' },
+  { loc: `${SITE_URL}/service/monthly-support.html`, lastmod: '2026-12-01', changefreq: 'monthly', priority: '0.9' },
+  { loc: `${SITE_URL}/tools/diagnostic.html`, lastmod: '2026-12-01', changefreq: 'monthly', priority: '0.8' },
   { loc: `${SITE_URL}/en.html`, lastmod: '2026-09-28', changefreq: 'monthly', priority: '0.7' },
 ];
 
